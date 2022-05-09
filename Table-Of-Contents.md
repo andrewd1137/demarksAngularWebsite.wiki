@@ -1,5 +1,5 @@
 # This Wiki shows the table of contents for AndyDeMarks Portfolio Site
-### Below are all the different wiki pages for the parts of this site:
+### Below are all the different wiki pages for the pages of this site:
 * [Main Page](https://github.com/andrewd1137/demarksAngularWebsite/wiki/Site's-Main-Page)
 * [About Page](https://github.com/andrewd1137/demarksAngularWebsite/wiki/Site's-About-Page)
 * [Education Page](https://github.com/andrewd1137/demarksAngularWebsite/wiki/Site's-Education-Page)
