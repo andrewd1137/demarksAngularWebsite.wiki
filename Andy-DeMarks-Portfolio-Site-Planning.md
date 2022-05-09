@@ -8,7 +8,7 @@
 * instagram link (uses instagram logo)
 * linkedin link (uses linkedin 'in' bug)
 * youtube link (uses youtube play icon)
-### Functionality
+### Functionality:
 * links will change opacity when hovered (typical navbar styling)
 * links will be centered vertically with a black background and white text/icon colors
 * navbar will have a fade in animation (0 -> 1 opacity animation)
